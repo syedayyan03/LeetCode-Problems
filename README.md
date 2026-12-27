@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3798-largest-even-number](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3798-largest-even-number) |
 | [3803-count-residue-prefixes](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3803-count-residue-prefixes) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3931-check-adjacent-digit-differences) |
 | [4006-count-valid-prefixes](https://github.com/syedayyan03/LeetCode-Problems/tree/master/4006-count-valid-prefixes) |
 ## Hash Table
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/syedayyan03/LeetCode-Problems/tree/master/3908-valid-digit-number) |
 ## Heap (Priority Queue)
 |  |
